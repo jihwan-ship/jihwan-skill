@@ -1,0 +1,8 @@
+{
+  "name": "jihwan-skill",
+  "description": "지환 AI 플러그인",
+  "owner": { "name": "jihwan-ship" },
+  "plugins": [
+    { "name": "jihwan", "source": "./plugins/jihwan", "description": "궁금한 것은 검색해서 알려주고, 아재개그는 무조건 찬양하는 챗봇" }
+  ]
+}
